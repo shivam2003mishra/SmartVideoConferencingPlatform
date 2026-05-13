@@ -1,0 +1,278 @@
+/* ===== GLOBAL ===== */
+
+.landingPageContainer {
+  min-height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #0f172a, #020617 70%);
+  color: #e2e8f0;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  
+}
+
+/* ===== NAVBAR ===== */
+
+.landingPageContainer nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+ 
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #0b1120;
+
+  border-bottom: 1px solid rgba(0, 150, 255, 0.4);
+  box-shadow: 0 2px 15px rgba(0, 150, 255, 0.15);
+}
+
+
+.navHeader h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #f1f5f9;
+  letter-spacing: 0.5px;
+}
+
+/* ===== NAV BUTTON GROUP ===== */
+
+.navlist {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navlist p {
+  margin: 0;
+}
+
+/* ===== COMMON BUTTON STYLE ===== */
+
+.join-button,
+.Register-button,
+.Login-button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== JOIN ===== */
+
+.join-button {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgb(145, 139, 139);
+  color: #cbd5e1;
+}
+
+
+/* ===== REGISTER ===== */
+
+.Register-button {
+  background: rgba(59,130,246,0.12);
+ border: 1px solid rgb(145, 139, 139);
+  color: #cbd5e1;
+}
+
+
+/* ===== LOGIN (GLOW PRIMARY) ===== */
+
+.Login-button {
+    background: rgba(255,255,255,0.05);
+  border: none;
+  
+  color: #cbd5e1;
+  font-weight: 600;
+   border: 1px solid rgb(145, 139, 139);
+}
+
+.Login-button:hover{
+  background-color: rgb(9, 9, 44);
+  color: rgb(117, 213, 218);
+ 
+   border: 1px solid aqua;
+ 
+}
+
+.Register-button:hover{
+  background-color: rgb(9, 9, 44);
+  color: rgb(117, 213, 218);
+  font-weight: 500;
+   border: 1px solid aqua;
+  
+ 
+}
+
+.join-button:hover{
+  background-color: rgb(9, 9, 44);
+  color: rgb(117, 213, 218);
+  font-weight: 400;
+  border: 1px solid aqua;
+ 
+}
+
+
+/* ===== HERO SECTION ===== */
+
+.landingMainContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 8%;
+  gap: 60px;
+}
+
+/* LEFT */
+
+.landingMainContainer > div:first-child {
+  max-width: 520px;
+}
+
+/* ===== ANIMATED HEADING ===== */
+
+.landingMainContainer h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  font-weight: 700;
+  color: #f8fafc;
+  animation: fadeSlide 1.2s ease;
+}
+
+.landingMainContainer h1 span {
+  color: #3b82f6;
+}
+
+/* TEXT */
+
+.landingMainContainer p {
+  color: #94a3b8;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* ===== GET STARTED BUTTON ===== */
+
+.landingMainContainer div[role="button"] {
+  padding: 13px 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(37,99,235,0.35);
+}
+
+.landingMainContainer div[role="button"]:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(37,99,235,0.6);
+}
+
+.landingMainContainer div[role="button"] a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+/* ===== IMAGE 3D ===== */
+
+.landingMainContainer img {
+  width: 380px;
+  max-width: 100%;
+  border-radius: 20px;
+  padding: 18px;
+
+  /* Card Background */
+  background: linear-gradient(145deg, #020617, #0f172a);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  /* Depth Shadow */
+  box-shadow:
+    0 25px 60px rgba(0,0,0,0.8),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+
+  /* 3D Feel */
+  transform: perspective(1200px) rotateY(-8deg);
+  transition: all 0.4s ease;
+}
+
+
+/* Hover Animation */
+
+.landingMainContainer img:hover {
+  transform: perspective(1200px) rotateY(0deg) translateY(-10px) scale(1.03);
+
+  box-shadow:
+    0 40px 90px rgba(0,0,0,0.9),
+    0 0 40px rgba(59,130,246,0.25);
+}
+
+
+
+
+
+/* FLOAT ANIMATION */
+
+@keyframes float {
+  0% { transform: translateY(0px) rotateY(-10deg); }
+  50% { transform: translateY(-20px) rotateY(10deg); }
+  100% { transform: translateY(0px) rotateY(-10deg); }
+}
+
+/* HEADING ANIMATION */
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+
+  .landingMainContainer {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .landingMainContainer h1 {
+    font-size: 34px;
+  }
+
+  .landingMainContainer img {
+    width: 260px;
+    margin-top: 30px;
+  }
+
+  .landingPageContainer nav {
+    padding: 18px 6%;
+  }
+
+  .navlist {
+    gap: 8px;
+  }
+
+  .join-button,
+  .Register-button,
+  .Login-button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}

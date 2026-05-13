@@ -1,0 +1,169 @@
+.meetVideoContainer {
+    position: relative;
+    height: 100vh;
+    background: rgb(1, 4, 48);
+}
+
+.meetUserVideo {
+    position: absolute;
+    bottom: 10vh;
+    height: 40vh;
+    width: auto;
+    left: 0;
+    border-radius: 20px;
+}
+
+.buttonContainers {
+    position: absolute;
+    width: 100vw;
+    bottom: 0;
+    text-align: center;
+}
+
+.buttonContainers svg {
+    font-size: 3rem;
+}
+
+.conferenceView { 
+
+    display: flex;
+    
+    padding: 10px;
+    gap: 10px;
+}
+
+.conferenceView  video {
+    width: auto;
+    height: 40vh;
+    /* min-width: 20vw; */
+    border-radius: 10px;
+}
+
+.chatRoom {
+    position: absolute;
+    height: 90vh;
+    right: 0;
+    background: white;
+    border-radius: 10px;
+    width: 30vw;
+    padding-inline: 20px;
+}
+
+.chatContainer {
+    position: relative;
+    height: 100%;
+}
+
+
+.chattingArea {
+    position: absolute;
+    bottom: 0;
+    
+}
+
+
+/*  css of the join as guest page  */
+/* Main container */
+.lobbyContainer {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Title */
+.lobbyTitle {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #7ad9fc;
+  letter-spacing: 0.5px;
+}
+
+/* Row (textfield + button same line) */
+.lobbyRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Textfield */
+.guestbox {
+  flex: 1;
+}
+
+/* Label color */
+.guestbox :global(.MuiInputLabel-root) {
+  color: #b0b3ff !important;
+}
+
+/* Border color */
+.guestbox :global(.MuiOutlinedInput-root .MuiOutlinedInput-notchedOutline) {
+  border-color: #6c63ff !important;
+}
+
+/* Hover */
+.guestbox :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+  border-color: #8f88ff !important;
+}
+
+/* Focus */
+.guestbox :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #4facfe !important;
+}
+
+/* Input text */
+.guestbox :global(.MuiOutlinedInput-input) {
+  color: rgb(80, 234, 210) !important;
+}
+
+/* Button */
+.connectbtn {
+  height: 56px;
+  padding: 0 26px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(135deg, #4facfe, #00f2fe) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important;
+  transition: 0.2s ease;
+  margin-left: 10%;
+}
+
+.connectbtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2) !important;
+}
+
+/* Video */
+.videoWrapper {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #6c63ff;
+}
+
+.video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .lobbyRow {
+    flex-direction: column;
+  }
+
+  .connectbtn {
+    margin-top: 50px;
+    width: 50%;
+  }
+}
+
+
+
